@@ -1,10 +1,20 @@
-# AceViewport
+<p align="center">
+  <img src="./aceviewport-logo.svg" alt="AceViewport" width="220">
+</p>
 
-**More code. Less scrolling.**
+<h3 align="center">More code. Less scrolling.</h3>
 
-Edit code in MODX Revolution while keeping the resource tree and Save button within reach. Scroll past the form fields to bring the editor into view. Resize the browser and the editor follows. Ace’s fullscreen button remains available.
+<p align="center">
+  Dynamic viewport sizing and automatic word wrap for Ace editors<br>
+  in MODX Revolution, keeping your Manager tree and toolbar always accessible.
+</p>
 
-Designed and developed by [Andrea Pettirossi](https://metododisegno.com).
+<p align="center">
+  Designed and developed by
+  <a href="https://metododisegno.com">Andrea Pettirossi</a>
+</p>
+
+---
 
 ## Install or upgrade
 
