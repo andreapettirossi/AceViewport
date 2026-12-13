@@ -16,6 +16,21 @@
 
 ---
 
+<h2 align="center">Same screen. Four times the code.</h2>
+
+<p align="center">
+  <img src="./aceviewport-before-after.gif"
+       alt="AceViewport before and after comparison in MODX Revolution"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>From 12 to 48 visible lines of code in this example.
+  Same viewport, same editor, same workflow.</em>
+</p>
+
+---
+
 ## Install or upgrade
 
 Release candidate 1.0.0-rc1 targets MODX Revolution 3 with the Ace Extra and a modern browser. Ace is a separate installation. The previous beta was tested with MODX 3.2.0 and Ace 1.9.8-pl. Test this candidate on staging first.
