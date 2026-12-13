@@ -1,0 +1,22 @@
+<?php
+$_lang['area_aceviewport_general'] = 'Impostazioni generali';
+$_lang['area_aceviewport_editors'] = 'Integrazione editor';
+$_lang['area_aceviewport_viewport'] = 'Area di lavoro';
+$_lang['setting_aceviewport.enabled'] = 'Attiva AceViewport';
+$_lang['setting_aceviewport.enabled_desc'] = 'Attiva AceViewport nei moduli selezionati del Manager.';
+$_lang['setting_aceviewport.word_wrap'] = 'A capo automatico';
+$_lang['setting_aceviewport.word_wrap_desc'] = 'Mostra le righe lunghe su più righe senza modificare il codice. Scegli No per usare la preferenza di Ace.';
+$_lang['setting_aceviewport.chunk_enabled'] = 'Chunk';
+$_lang['setting_aceviewport.chunk_enabled_desc'] = 'Regola l’altezza dell’editor nella sezione Chunk.';
+$_lang['setting_aceviewport.plugin_enabled'] = 'Plugin';
+$_lang['setting_aceviewport.plugin_enabled_desc'] = 'Regola l’altezza dell’editor nella sezione Plugin.';
+$_lang['setting_aceviewport.snippet_enabled'] = 'Snippet';
+$_lang['setting_aceviewport.snippet_enabled_desc'] = 'Regola l’altezza dell’editor nella sezione Snippet.';
+$_lang['setting_aceviewport.template_enabled'] = 'Template';
+$_lang['setting_aceviewport.template_enabled_desc'] = 'Regola l’altezza dell’editor nella sezione Template.';
+$_lang['setting_aceviewport.tv_enabled'] = 'Variabili di template';
+$_lang['setting_aceviewport.tv_enabled_desc'] = 'Regola l’altezza dell’editor nella sezione Variabili di template.';
+$_lang['setting_aceviewport.element_offset'] = 'Margine per gli elementi';
+$_lang['setting_aceviewport.element_offset_desc'] = 'Spazio verticale in pixel riservato ai comandi del Manager. Aumenta il valore per ridurre l’altezza dell’editor. Valore predefinito 100 px.';
+$_lang['setting_aceviewport.tv_offset'] = 'Margine per le variabili di template';
+$_lang['setting_aceviewport.tv_offset_desc'] = 'Spazio verticale in pixel riservato ai comandi del Manager. Aumenta il valore per ridurre l’altezza dell’editor. Valore predefinito 180 px.';

@@ -1,0 +1,22 @@
+<?php
+$_lang['area_aceviewport_general'] = 'General settings';
+$_lang['area_aceviewport_editors'] = 'Editor integration';
+$_lang['area_aceviewport_viewport'] = 'Viewport settings';
+$_lang['setting_aceviewport.enabled'] = 'Enable AceViewport';
+$_lang['setting_aceviewport.enabled_desc'] = 'Use AceViewport on the selected Manager forms.';
+$_lang['setting_aceviewport.word_wrap'] = 'Word wrap';
+$_lang['setting_aceviewport.word_wrap_desc'] = 'Wrap long lines visually without changing the source. Select No to use the Ace preference.';
+$_lang['setting_aceviewport.chunk_enabled'] = 'Chunks';
+$_lang['setting_aceviewport.chunk_enabled_desc'] = 'Adjust editor height in Chunks.';
+$_lang['setting_aceviewport.plugin_enabled'] = 'Plugins';
+$_lang['setting_aceviewport.plugin_enabled_desc'] = 'Adjust editor height in Plugins.';
+$_lang['setting_aceviewport.snippet_enabled'] = 'Snippets';
+$_lang['setting_aceviewport.snippet_enabled_desc'] = 'Adjust editor height in Snippets.';
+$_lang['setting_aceviewport.template_enabled'] = 'Templates';
+$_lang['setting_aceviewport.template_enabled_desc'] = 'Adjust editor height in Templates.';
+$_lang['setting_aceviewport.tv_enabled'] = 'Template Variables';
+$_lang['setting_aceviewport.tv_enabled_desc'] = 'Adjust editor height in Template Variables.';
+$_lang['setting_aceviewport.element_offset'] = 'Element offset';
+$_lang['setting_aceviewport.element_offset_desc'] = 'Vertical space reserved for Manager controls in pixels. Increase this value to make the editor shorter. Default 100 px.';
+$_lang['setting_aceviewport.tv_offset'] = 'Template Variable offset';
+$_lang['setting_aceviewport.tv_offset_desc'] = 'Vertical space reserved for Manager controls in pixels. Increase this value to make the editor shorter. Default 180 px.';

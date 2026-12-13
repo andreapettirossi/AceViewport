@@ -1,0 +1,13 @@
+1.0.0-rc1
+- Separate the Installer summary from the GitHub guide.
+- Add author credits and document upgrades and rollback checks.
+- Retain the editor behavior and settings of beta 2.
+
+1.0.0-beta2
+- Enable visual word wrap by default with an option to follow Ace.
+- Group settings and add Italian and Spanish translations.
+- Preserve custom offsets when moving existing settings.
+
+1.0.0-beta1
+- Size Ace editors for templates, chunks, snippets, plugins and Ace Template Variables.
+- Add independent controls for editor types and vertical offsets.

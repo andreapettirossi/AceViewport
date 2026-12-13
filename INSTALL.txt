@@ -1,0 +1,11 @@
+AceViewport 1.0.0-rc1
+More code. Less scrolling.
+
+Fit Ace editors to the available height while keeping the MODX tree and toolbar in reach. Long lines wrap visually by default.
+
+Requires MODX Revolution 3 and the Ace Extra. Disable any earlier manual sizing plugin. Keep the previous packaged version installed when upgrading.
+
+After installation, clear the MODX cache and reopen your editor. Filter System Settings by aceviewport to adjust the height or use the native Ace wrap preference.
+
+Designed and developed by Andrea Pettirossi
+https://metododisegno.com
