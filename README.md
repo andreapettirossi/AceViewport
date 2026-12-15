@@ -71,3 +71,9 @@ Include MODX and Ace versions, browser, zoom and reproduction steps when reporti
 Run `php build.php /path/to/modx` from this directory using CLI PHP with ZIP support and a disposable MODX 3 development installation. The builder embeds fit.js in plugin.php and packages the lexicons and migration. It replaces existing build output with the same signature in the active workspace packages directory.
 
 [Release history](CHANGELOG.txt) · [MIT License](LICENSE) · © 2026 Andrea Pettirossi
+
+## Related projects
+
+[**modSaveState**](https://github.com/andreapettirossi/modSaveState) — Know when it's saved.
+
+A visual save status indicator for MODX Revolution, providing immediate feedback on unsaved changes, saving progress and successful saves across the Manager.
